@@ -1,0 +1,16 @@
+.menu{
+    font-weight: bolder;
+    font-size: 20px;
+
+}
+h1{
+    display: flex;
+    justify-content: center;
+}
+body{
+    background-color: #D1D9D9;
+}
+.sale{
+    font-weight: bolder;
+    font-size: 20px;
+}

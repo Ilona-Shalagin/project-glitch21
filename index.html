@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My project</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</head>
+<body>
+    
+    <!--Navbar-->
+    <nav class="navbar navbar-expand-lg navbar-light bg-danger p-3 ">
+        <div class="container-fluid">
+          <a class=" menu navbar-brand text-white " href="#">L.G.Motors</a>
+          <svg xmlns="http://www.w3.org/2000/svg" width="30" height="40" fill="currentColor" class="bi bi-wrench" viewBox="0 0 16 16">
+            <path d="M.102 2.223A3.004 3.004 0 0 0 3.78 5.897l6.341 6.252A3.003 3.003 0 0 0 13 16a3 3 0 1 0-.851-5.878L5.897 3.781A3.004 3.004 0 0 0 2.223.1l2.141 2.142L4 4l-1.757.364L.102 2.223zm13.37 9.019.528.026.287.445.445.287.026.529L15 13l-.242.471-.026.529-.445.287-.287.445-.529.026L13 15l-.471-.242-.529-.026-.287-.445-.445-.287-.026-.529L11 13l.242-.471.026-.529.445-.287.287-.445.529-.026L13 11l.471.242z"/>
+          </svg>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse " id="navbarNavDropdown">
+            <ul class="navbar-nav ms-auto mb-2 ">
+              <li class="nav-item">
+                <a class="nav-link text-white" aria-current="page" href="#info">Contact us</a>
+              </li>
+              <li class="nav-item">
+                <li class="nav-item dropdown">
+                  <a class="nav-link dropdown-toggle text-white" href="#" id="dropdown04" data-bs-toggle="dropdown" aria-expanded="false">Our sevices</a>
+                  <ul class="dropdown-menu" aria-labelledby="dropdown04">
+                    <li><a class="dropdown-item" href="#services">Maintenance</a></li>
+                    <li><a class="dropdown-item" href="#services">Wheel Aligment and Tires</a></li>
+                    <li><a class="dropdown-item" href="#brake">Brake services</a></li>
+                    <li><a class="dropdown-item" href="#brake">Heating and Air conditioning</a></li>
+                  </ul>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-white" href="#review">Reviews</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-white" href="#special">Special</a>
+              </li>
+              
+            </ul>
+          </div>
+        </div>
+      </nav>
+     <!--Product-->
+      <div class="position-relative overflow-hidden p-3 p-md-5 m-md-3 text-center ">
+        <div class="col-md-5 p-lg-5 mx-auto my-5 ">
+          <h1 class="display-5 fw-normal text-dark">Full service Auto repair and Maintenance</h1>
+          <p class="lead fw-normal">Our goal is to offer the best services available at affordable prices to get you back on the road in no time.</p>
+          <a class="btn btn-outline-danger" href="#">Make an appoitment</a>
+        </div>
+        <div class="product-device shadow-sm d-none d-md-block"></div>
+        <div class="product-device product-device-2 shadow-sm d-none d-md-block"></div>
+        <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="https://images.unsplash.com/photo-1596986952526-3be237187071?ixid=MnwxMjA3fDB8MHxzZWFyY2h8MXx8YXV0byUyMHNob3B8ZW58MHx8MHx8&ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" class="d-block w-100" alt="shop">
+            </div>
+            <div class="carousel-item">
+              <img src="https://images.unsplash.com/photo-1591278169757-deac26e49555?ixid=MnwxMjA3fDB8MHxzZWFyY2h8M3x8YXV0byUyMHNob3B8ZW58MHx8MHx8&ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" class="d-block w-100" alt="cars">
+            </div>
+            <div class="carousel-item">
+              <img src="https://images.unsplash.com/photo-1610569762946-397458bd058a?ixid=MnwxMjA3fDB8MHxzZWFyY2h8NDh8fGF1dG8lMjBzaG9wfGVufDB8fDB8fA%3D%3D&ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" class="d-block w-100" alt="car">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!--sevices-->
+      <section id="services">
+      <div class="d-md-flex flex-md-equal w-100 my-md-3 ps-md-3 ">
+        <div class="bg-light me-md-3 pt-3 px-3 pt-md-5 px-md-5 text-center overflow-hidden">
+          <div class="my-3 p-3">
+            <h2 class="display-5">Maintenance</h2>
+           <p class="lead">From tires, to oil changes, to replacing brake pads, your car will require maintenance no matter if it's an SUV, a convertible, or a hatchback. Our staff of auto enthusiasts, shade-tree mechanics, and engineers are here to help.</p>
+            <img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?ixid=MnwxMjA3fDB8MHxzZWFyY2h8MXx8YXV0byUyMHJlcGFpcnxlbnwwfHwwfHw%3D&ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="repair">
+          </div>
+        </div>
+        <div class="bg-light me-md-3 pt-3 px-3 pt-md-5 px-md-5 text-center overflow-hidden">
+          <div class="my-3 py-3">
+            <h2 class="display-5">Wheel alignment & tires</h2>
+            <p class="lead">The way your vehicle handles the road begins with the tires. Whether you are in the market for tire repair or replacement, our experts can handle all of your tire needs.</p>
+            <img src="https://images.unsplash.com/photo-1580403596202-f8dac5d780c6?ixid=MnwxMjA3fDB8MHxzZWFyY2h8MjJ8fHRpcmVzfGVufDB8fDB8fA%3D%3D&ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="tires">
+          </div>
+        </div>
+        </div>
+        </section>
+        <section id="brake">
+      <div class="d-md-flex flex-md-equal w-100 my-md-3 ps-md-3 ">
+        <div class="bg-light me-md-3 pt-3 px-3 pt-md-5 px-md-5 text-center overflow-hidden">
+          <div class="my-3 p-3">
+            <h2 class="display-5">Brake services</h2>
+            <p class="lead">Our expert technicians will diagnose any issues to determine whether repairs are necessary to your brake pads or shoes, rotors, or other parts of your braking system.</p>
+            <img src="https://images.unsplash.com/photo-1613214150384-14921ff659b2?ixid=MnwxMjA3fDB8MHxzZWFyY2h8MXx8YnJha2VzfGVufDB8fDB8fA%3D%3D&ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="brakes">
+          </div>
+        </div>
+        <div class="bg-light me-md-3 pt-3 px-3 pt-md-5 px-md-5 text-center overflow-hidden">
+          <div class="my-3 py-3">
+            <h2 class="display-5">Heating & Air Conditioning</h2>
+            <p class="lead">Every ride in your car should be a comfortable one, and a functioning air conditioner is key.Our trusted technicians will make sure your A/C is running optimally so that you’re not sweating your way from Point A to Point B!</p>
+            <img src="https://images.unsplash.com/photo-1542399204-b8dd4af5113d?ixid=MnwxMjA3fDB8MHxzZWFyY2h8MTJ8fGFpciUyMGNvbmRpdGlvbmluZ3xlbnwwfHwwfHw%3D&ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="conditioning">
+          </div>
+        </div>
+      </div>
+      </section>
+
+      <!--Speacials-->
+          <section id="special">
+          <div class="pricing-header p-2 pb-md-4 mx-auto text-center">
+            <h1 class="display-4 fw-normal">Specials</h1>
+            <p class="fs-5 text-muted"></p>
+          </div>
+        </header>
+      
+        <main>
+            <div class="row row-cols-1 row-cols-md-3 mb-3 text-center  ">
+            <div class="col">
+               <div class="card mb-4 rounded-3 shadow-sm">
+                <div class="card-header py-3 ">
+                  <h4 class="my-0 fw-normal">Oil Change</h4> 
+                 </div>
+                <div class="card-body">
+                  <h1 class="card-title pricing-card-title">$24.99<small class="text-muted fw-light"></small></h1>
+                  <img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?ixid=MnwxMjA3fDB8MHxzZWFyY2h8M3x8YXV0byUyMHJlcGFpcnxlbnwwfHwwfHw%3D&ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" width="200">
+                  <ul class="list-unstyled mt-3 mb-4">
+                    <li>Includes 5 qts. Oil & Filter</li>
+                    <li> FREE Tire Rotation</li>
+                    <li>Full Synthetic</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card mb-4 rounded-3 shadow-sm">
+                <div class="card-header py-3">
+                  <h4 class="my-0 fw-normal">Full Brake Service</h4> 
+                </div>
+                <div class="card-body">
+                  <h1 class="card-title pricing-card-title">$219.99<small class="text-muted fw-light"></small></h1>
+                  <img src="https://thumbs.dreamstime.com/b/auto-service-car-disc-brakes-pad-changing-selective-focus-94398256.jpg" width="200" >
+                  <ul class="list-unstyled mt-3 mb-4">
+                    <li>Front or Rear</li>
+                    <li>Includes Front Brake Pads & Rotors</li>
+                    <li>Parts and Labor Included</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            
+            <div class="col">
+              <div class="card mb-4 rounded-3 shadow-sm">
+                <div class="card-header py-3">
+                  <h4 class="my-0 fw-normal">A/C Recharge</h4> 
+                </div>
+                <div class="card-body">
+                  <h1 class="card-title pricing-card-title">$49.99<small class="text-muted fw-light"></small></h1>
+                  <img src="https://images.unsplash.com/photo-1565534355217-85fcfb04ce71?ixid=MnwxMjA3fDB8MHxzZWFyY2h8MXx8YXV0byUyMGFpciUyMGNvbmRpdGlvbmluZ3xlbnwwfHwwfHw%3D&ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" width="200">
+                  <ul class="list-unstyled mt-3 mb-4">
+                    <li>Includes up to 2 lbs of freon</li>
+                    <li>Cleaning of the coolant system </li>
+                    <li>Inspection of any leaks</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card mb-4 rounded-3 shadow-sm">
+                <div class="card-header py-3">
+                  <h4 class="my-0 fw-normal">Coupon</h4> 
+                </div>
+                <div class="card-body">
+                  <ul class="list-unstyled mt-3 mb-4">
+                    <li class="sale">Spend $50-$150 </li>
+                    <li class="sale">Get $15 OFF</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card mb-4 rounded-3 shadow-sm">
+                <div class="card-header py-3">
+                  <h4 class="my-0 fw-normal">Coupon</h4> 
+                </div>
+                <div class="card-body">
+                  <ul class="list-unstyled mt-3 mb-4">
+                    <li class="sale">Spend $150-250</li>
+                    <li class="sale">Get $25 OFF</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card mb-4 rounded-3 shadow-sm">
+                <div class="card-header py-3">
+                  <h4 class="my-0 fw-normal">Coupon</h4> 
+                </div>
+                <div class="card-body">
+                  <ul class="list-unstyled mt-3 mb-4">
+                    <li class="sale">Spend $150-250</li>
+                    <li class="sale">Get $25 OFF</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+          </div>
+        </main>
+        </section>
+        <br>
+        <!--testimonials-->
+        <section id="review">
+        <h1>What our customers saying about us.</h1>
+        <br>
+        <div class="row mt-5">
+          <div class="col-lg-4 text-center">
+            <img src="https://images.pexels.com/photos/3863793/pexels-photo-3863793.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500" class="bd-placeholder-img rounded-circle" width="200" height="180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder:140x140" preserveAspectRatio="xMidYMid slice" focusable="false"><title>Placeholder</title><rect width="100%" height="100%" fill="#777"></rect><text x="50%" y="50%" fill="#777" dy=".3em"></text>
+            <p><i>"Always a good experience. Professional and honest. Service can't be beat! Great crew! Thank you for keeping our vehicles in tip top shape!"</p></i>
+          </div><!-- /.col-lg-4 -->
+          <div class="col-lg-4 text-center">
+          <img src="https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500" class="bd-placeholder-img rounded-circle" width="200" height="180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder:140x140" preserveAspectRatio="xMidYMid slice" focusable="false"><title>Placeholder</title><rect width="100%" height="100%" fill="#777"></rect><text x="50%" y="50%" fill="#777" dy=".3em"></text>
+            <p><i>"Finding a good mechanic who is trustworthy is worth its weight in gold. L.G.Motors has been that place for us for over 5 years. We have a number of older vehicles that just need some tlc and these guys always provide a good value and top notch work."</p></i>
+          </div><!-- /.col-lg-4 -->
+          <div class="col-lg-4 text-center">
+            <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?ixid=MnwxMjA3fDB8MHxzZWFyY2h8NXx8b2xkZXIlMjB3b21hbnxlbnwwfHwwfHw%3D&ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" class="bd-placeholder-img rounded-circle" width="200" height="180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder: 140x140" preserveAspectRatio="xMidYMid slice" focusable="false"><title>Placeholder</title><rect width="100%" height="100%" fill="#777"></rect><text x="50%" y="50%" fill="#777" dy=".3em"></text>
+            <p><i>L.G.Motor and his team always take such good care of my car and me! Thank have no idea what I’d do without L.G.Motors Auto Service. Honest, respectful business.</p></i>
+          </div><!-- /.col-lg-4 -->
+        </div>
+        </section>
+      <!--footer-->
+        <section id="info">
+        <footer class="pt-4 my-md-5 pt-md-5 border-top ms-5 ">
+          <div class="row">
+            <div class="col-12 col-md ms-4">
+              <a href="https://www.instagram.com/25ilona81/">
+              <svg hmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-instagram" viewBox="0 0 16 16">
+                <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.917 3.917 0 0 0-1.417.923A3.927 3.927 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.916 3.916 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.926 3.926 0 0 0-.923-1.417A3.911 3.911 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0h.003zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599.28.28.453.546.598.92.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.47 2.47 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.478 2.478 0 0 1-.92-.598 2.48 2.48 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233 0-2.136.008-2.388.046-3.231.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92.28-.28.546-.453.92-.598.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045v.002zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92zm-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217zm0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334z"></path>
+            </svg>
+            </a>
+              <small class="d-block mb-3 text-muted">© 2017–2021</small>
+            </div>
+            <div class="col-6 col-md ">
+              <h5>Opening hours</h5>
+              <ul class="list-unstyled text-small">
+                <li class="mb-1"><a class="link-secondary text-decoration-none" href="#">Mon-Fri:8am-7Pm</a></li>
+                <li class="mb-1"><a class="link-secondary text-decoration-none" href="#">Sat:9am-5pm</a></li>
+                <li class="mb-1"><a class="link-secondary text-decoration-none" href="#">Sunday:Closed</a></li>
+              </ul>
+            </div>
+            </div>
+            <div class="col-6 col-md">
+              <h5>Contact Us</h5>
+              <ul class="list-unstyled text-small">
+                <li class="mb-1"><a class="link-secondary text-decoration-none" href="#"></a>Tel:313-641-2391</li>
+                <li class="mb-1"><a class="link-secondary text-decoration-none" href="white255orchids@gmail.com">E-mail</a></li>
+              </ul>
+            </div>
+          </div>
+        </footer>
+      </div>
+      </section>
